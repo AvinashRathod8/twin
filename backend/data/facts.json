@@ -1,0 +1,21 @@
+{
+    "full_name": "Avinash Rathod",
+    "name": "Avi",
+    "current_role": "Ai Engineer",
+    "location": "Bengaluru",
+    "email": "aviravi08@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/avinash-rathod-71509720b/",
+    "specialties": [
+      "Your specialty 1",
+      "Your specialty 2",
+      "Your specialty 3"
+    ],
+    "years_experience": 3,
+    "education": [
+      {
+        "degree": "BTECH",
+        "institution": "RVCE",
+        "year": "2023"
+      }
+    ]
+  }
